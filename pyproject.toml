@@ -6,15 +6,17 @@ build-backend = "setuptools.build_meta"
 name = "matha-lib"
 version = "2.0.0"
 authors = [
-  { name="AstroJr0" },
+  { name = "astrojr0" },
 ]
-description = "A universal math library for Python: Math All Utilities."
+description = "Matha-lib, a math library containing various useful functions, constants out-of-the-box. Helpful for rookies!"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "0BSD" }
+license = { text = "Apache-2.0" }
 
 classifiers = [
+    "License :: OSI Approved :: Apache Software License",
     "Programming Language :: Python :: 3",
+    "Programming Language :: C",
     "Operating System :: OS Independent",
 ]
 
@@ -28,5 +30,6 @@ dependencies = [
 packages = ["matha"]
 
 [project.urls]
-"Homepage" = "https://github.com/AstroJr0/matha-lib"
-"Bug Tracker" = "https://github.com/AstroJr0/matha-lib/issues"
+"Homepage" = "https://codeberg.org/astrojr0/matha-lib"
+"Source" = "https://codeberg.org/astrojr0/matha-lib"
+"Bug Tracker" = "https://codeberg.org/astrojr0/matha-lib/issues"
